@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+# stage 1 only (per-question statistics on Kaggle CPU)
+sentence-transformers
+datasets

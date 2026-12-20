@@ -1,0 +1,24 @@
+Datasets and resources used in "When the Graph Changes Underneath: Certified Abstention for Conformal Knowledge-Graph Question Answering after Knowledge Updates"
+
+1. WebQSP with per-question Freebase subgraphs (Reasoning on Graphs release)
+   https://huggingface.co/datasets/rmanluo/RoG-webqsp
+   Splits used: train, validation, test (pooled; 4,507 of 4,700 questions kept)
+
+2. ComplexWebQuestions (CWQ) with per-question Freebase subgraphs (Reasoning on Graphs release)
+   https://huggingface.co/datasets/rmanluo/RoG-cwq
+   Splits used: validation (3,519) and test (3,531); 5,696 of 7,050 questions kept
+
+3. Original question sets
+   WebQSP: Yih et al., ACL 2016, https://doi.org/10.18653/v1/P16-2033
+   CWQ: Talmor and Berant, NAACL 2018, https://doi.org/10.18653/v1/N18-1059
+   Freebase: Bollacker et al., SIGMOD 2008, https://doi.org/10.1145/1376616.1376746
+
+4. Sentence encoder used as the path scorer
+   sentence-transformers/all-MiniLM-L6-v2
+   https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+
+5. Derived data released with this paper (in this package, results/)
+   v2_WebQSP_b8.csv.gz, v2_WebQSP_b64.csv.gz, v2_CWQ_b6.csv.gz, v2_CWQ_b32.csv.gz
+     per-question statistics for every graph update (510,150 rows)
+   t2v2_calibration_runs.csv.gz  all calibration-test split evaluations
+   t2v2_summary_wide_beam.csv   the averages reported in Tables 1-4
